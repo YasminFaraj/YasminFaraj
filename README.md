@@ -1,20 +1,26 @@
 <h1 align="center">Oi, eu sou a Yasmin 👋</h1>
 <p align="center">
-  Recém-formada em Ciência da Computação • Machine Learning • Mobile • Back-end
+  Recém-formada em Ciência da Computação • Desenvolvimento Full Stack • Mobile • Machine Learning
 </p>
 
 ---
 
 ### 💻 Sobre mim
 - 🎓 Bacharel em Ciência da Computação
-- 🤖 Interesse em machine learning e análise de dados
-- 📱 Desenvolvimento Android com Kotlin e Jetpack Compose
+- 💻 Interesse em desenvolvimento de software em geral: full stack, back-end, front-end e mobile
+- 📱 Android com Kotlin e Jetpack Compose
+- 🤖 Machine learning e análise de dados
 - 🧩 Boas práticas: design patterns, MVVM e arquitetura limpa
 
 ### 🛠️ Tecnologias
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,kotlin,cs,ts,c,html,sklearn,tensorflow,androidstudio,git" />
+  <img src="https://skillicons.dev/icons?i=python,java,kotlin,cs,ts,c,html,react,fastapi,tailwind,sqlite,sklearn,tensorflow,opencv,androidstudio,git" />
 </p>
+
+### 🎓 TCC: Eucharist Count
+**[EucharistCount-TCC](https://github.com/FelipeUemura11/EucharistCount-TCC)**: sistema full stack de contagem de pessoas em tempo real com visão computacional, criado para ajudar igrejas a estimar a ocupação das celebrações. Roda localmente, sem GPU e sem guardar imagens (LGPD).
+
+`React` `TypeScript` `Tailwind` `FastAPI` `SQLite` `YOLO` `ByteTrack` `OpenCV`
 
 ### 🚀 Projetos em destaque
 | Projeto | Descrição | Stack |
