@@ -1,6 +1,6 @@
-<h1 align="center">Oi, eu sou a Yasmin 👋</h1>
+<h1 align="center">Yasmin Faraj</h1>
 <p align="center">
-  Recém-formada em Ciência da Computação • Desenvolvimento Full Stack • Mobile • Machine Learning
+  Desenvolvedora de Software • Ciência da Computação
 </p>
 
 ---
